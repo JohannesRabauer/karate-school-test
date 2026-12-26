@@ -1,5 +1,5 @@
 // Entry point
-import * as Phaser from 'https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.esm.js';
+import * as Phaser from '../vendor/phaser-3.60.0.esm.js';
 import createConfig from './config.js';
 import BootScene from './scenes/BootScene.js';
 import PreloaderScene from './scenes/PreloaderScene.js';

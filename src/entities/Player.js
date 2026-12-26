@@ -1,4 +1,4 @@
-import * as Phaser from 'https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.esm.js';
+import * as Phaser from '../../vendor/phaser-3.60.0.esm.js';
 
 /**
  * Player entity with movement, attack, dash and simple combo

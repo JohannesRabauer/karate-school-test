@@ -1,4 +1,4 @@
-import * as Phaser from 'https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.esm.js';
+import * as Phaser from '../../vendor/phaser-3.60.0.esm.js';
 
 /**
  * Simple Enemy with a tiny FSM: idle -> patrol -> chase -> attack -> knocked
